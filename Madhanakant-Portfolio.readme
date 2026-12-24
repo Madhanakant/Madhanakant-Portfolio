@@ -1,0 +1,93 @@
+# Madhanakant K.K. — Interactive Developer Portfolio
+
+A personal developer portfolio built with React and TypeScript, featuring an interactive 3D hero experience, animated interface elements and structured sections for projects, skills, experience and contact information.
+
+## Highlights
+- Responsive portfolio layout
+- Interactive 3D scene with a fallback visual
+- Animated transitions and interface interactions
+- Project showcase cards
+- Skills and experience sections
+- Command menu and back-to-top interaction
+- Contact section with configurable form endpoint
+- Reduced-motion and device capability considerations for the 3D experience
+
+## Tech Stack
+- React 19
+- TypeScript
+- Vite
+- Three.js
+- React Three Fiber
+- Drei
+- Framer Motion
+- Tailwind CSS (Vite integration)
+- Lucide React
+
+## Prerequisites
+- Node.js 22.12 or newer
+- npm
+
+## Run Locally
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Madhanakant/Madhanakant-Portfolio.git
+   cd Madhanakant-Portfolio
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+4. Open the local URL printed by Vite (usually `http://localhost:5173`).
+
+## Production Build
+Run the TypeScript check and create the production build:
+
+```bash
+npm run build
+npm run preview
+```
+
+The production files are generated in the `dist/` directory.
+
+## Project Structure
+```text
+Madhanakant-Portfolio/
+├── public/
+│   ├── favicon.svg
+│   └── projects/
+├── src/
+│   ├── components/
+│   ├── data/
+│   ├── hooks/
+│   ├── sections/
+│   ├── three/
+│   ├── App.tsx
+│   ├── index.css
+│   └── main.tsx
+├── package.json
+├── vite.config.ts
+└── Madhanakant-Portfolio.readme
+```
+
+## Customisation
+- Update profile information and links in `src/data/profile.ts`.
+- Update project descriptions and links in `src/data/projects.ts`.
+- Update skill information in `src/data/skills.ts`.
+- Configure `VITE_FORM_ENDPOINT` in a local `.env.local` file or in your deployment provider's environment settings if you want the contact form to submit to a form service.
+
+Do not commit private keys, tokens or secret environment values.
+
+## Deployment
+The project is configured for Vercel. Import the GitHub repository into Vercel and use the standard Vite settings:
+- Build command: `npm run build`
+- Output directory: `dist`
+
+## Accessibility and Performance
+The 3D scene is conditionally loaded for supported desktop environments; an SVG fallback is used when the 3D experience is unavailable or reduced motion is requested.
+
+---
+Designed and developed by Madhanakant.
