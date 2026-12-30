@@ -17,7 +17,7 @@ const jdbc = ['Personal Finance Tracker']
 export const skills: { category: string; items: Skill[] }[] = [
   { category: 'Programming', items: [
     { name: 'Java', brand: siOpenjdk, note: 'My primary language and the centre of my backend focus.', usedIn: java },
-    { name: 'Python', brand: siPython, note: 'A second programming language I work with.' },
+    { name: 'Python', brand: siPython, note: 'A second programming language I work with.', usedIn: ['CivicLens'] },
     { name: 'SQL', icon: Database, note: 'Schemas, constraints, indexes and aggregate queries.', usedIn: jdbc },
   ]},
   { category: 'Frontend', items: [

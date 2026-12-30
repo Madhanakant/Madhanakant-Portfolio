@@ -9,7 +9,7 @@ export interface Project {
   demo?: string // add only a real, working URL
   image?: string
   visual?: Visual
-  lang: 'Java' | 'JavaScript'
+  lang: 'Java' | 'JavaScript' | 'Python'
   highlights?: string[]
 }
 
@@ -17,6 +17,18 @@ const gh = 'https://github.com/Madhanakant/'
 
 /** Written from each repository's README and source (December 2026). */
 export const featured: Project[] = [
+  {
+    title: 'CivicLens',
+    lang: 'Python',
+    highlights: ['Citizen, officer and admin accounts', 'Priority score that shows how it was worked out', 'Nearby duplicate reports flagged for human review'],
+    kind: 'Full-stack web application',
+    description:
+      'Citizens report public infrastructure problems with a photo and map pin; authorities verify, prioritise, assign and resolve them. Categories are currently suggested by keyword rules (demo mode), not a trained model.',
+    tags: ['Python', 'FastAPI', 'PostgreSQL', 'React', 'TypeScript'],
+    repo: gh + 'civiclens',
+    demo: 'https://civiclens-taupe.vercel.app/',
+    image: '/projects/civiclens.webp',
+  },
   {
     title: 'Personal Finance Tracker',
     lang: 'Java',

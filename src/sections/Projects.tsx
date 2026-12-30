@@ -5,7 +5,7 @@ import { ProjectCard } from '../components/ProjectCard'
 import { GitHubLive } from '../components/GitHubLive'
 import { featured, more } from '../data/projects'
 
-const filters = ['All', 'Java', 'JavaScript'] as const
+const filters = ['All', 'Java', 'JavaScript', 'Python'] as const
 const pop = { layout: true, initial: { opacity: 0, scale: 0.94 }, animate: { opacity: 1, scale: 1 }, exit: { opacity: 0, scale: 0.94 } }
 
 export function Projects() {
